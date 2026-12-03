@@ -4,55 +4,39 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Webpage | Learning Web & Programming</title>
-    <meta name="description" content="Learn HTML5, web design, web development and programming.">
-    <meta name="author" content="My Name">
+    <title>My Webpage</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
         <h1>My Webpage</h1>
-        <p>Learning Web & Programming</p>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
     </header>
-    <nav aria-label="Main navigation">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#contact">Contact</a>
-    </nav>
     <main id="home">
-        <section id="about" aria-labelledby="about-heading">
-            <h2 id="about-heading">About Us</h2>
-            <article>
-                <h3>Welcome to My Webpage</h3>
-                <p>Welcome to my webpage. This webpage is created for learning HTML5, web development and programming.</p>
-            </article>
+        <section id="about">
+            <h2>About Us</h2>
+            <p>Welcome to my webpage. Learning HTML, CSS and Programming.</p>
         </section>
-        <section id="services" aria-labelledby="services-heading">
-            <h2 id="services-heading">Our Services</h2>
-            <article>
-                <h3>Web Design</h3>
-                <p>Creating attractive and user-friendly websites.</p>
-            </article>
-            <article>
-                <h3>Web Development</h3>
-                <p>Building responsive and functional websites.</p>
-            </article>
-            <article>
-                <h3>Programming</h3>
-                <p>Learning programming languages and coding skills.</p>
-            </article>
+        <section id="services">
+            <h2>Our Services</h2>
+            <div class="grid">
+                <article class="card">Web Design</article>
+                <article class="card">Web Development</article>
+                <article class="card">Programming</article>
+            </div>
         </section>
-        <aside aria-label="Learning information">
-            <h2>Learning Tips</h2>
-            <p>Practice HTML every day to improve your web development skills.</p>
-        </aside>
-        <section id="contact" aria-labelledby="contact-heading">
-            <h2 id="contact-heading">Contact Us</h2>
-            <p>Email: <a href="mailto:example@gmail.com">example@gmail.com</a></p>
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>Email: example@gmail.com</p>
         </section>
     </main>
     <footer>
-        <p>Copyright &copy; 2026 My First Webpage</p>
+        <p>Copyright &copy; 2026 My Webpage</p>
     </footer>
 </body>
 </html>
