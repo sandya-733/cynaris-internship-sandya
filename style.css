@@ -4,6 +4,7 @@
     padding: 0;
     box-sizing: border-box;
 }
+
 body {
     font-family: Arial, sans-serif;
     line-height: 1.6;
@@ -11,66 +12,87 @@ body {
     display: flex;
     flex-direction: column;
 }
+
 header {
     background: #333;
     color: white;
-    padding: 20px;
+    padding: 1rem;
     display: flex;
-    justify-content: space-between;
+    flex-direction: column;
     align-items: center;
+    gap: 1rem;
 }
+
 nav {
     display: flex;
-    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
 }
+
 nav a {
     color: white;
     text-decoration: none;
-    transition: 0.3s;
 }
+
 nav a:hover {
     color: orange;
 }
+
 main {
-    padding: 20px;
+    padding: 1rem;
     flex: 1;
 }
+
 section {
-    margin-bottom: 30px;
+    margin-bottom: 2rem;
 }
-#search {
-    padding: 10px;
-    margin: 15px 0;
-}
+
 .grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-top: 1rem;
 }
+
 .card {
     background: #eee;
-    padding: 30px;
+    padding: 2rem;
     text-align: center;
-    border-radius: 8px;
+    border-radius: 0.5rem;
     transition: 0.3s;
 }
+
 .card:hover {
     background: #333;
     color: white;
-    transform: translateY(-5px);
+    transform: translateY(-0.3rem);
 }
+
 footer {
     background: #333;
     color: white;
     text-align: center;
-    padding: 15px;
+    padding: 1rem;
 }
-@media (max-width: 600px) {
+
+@media (min-width: 48rem) {
     header {
-        flex-direction: column;
-        gap: 10px;
+        flex-direction: row;
+        justify-content: space-between;
     }
+
     .grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 75rem) {
+    .grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    main {
+        padding: 2rem;
     }
 }
