@@ -4,39 +4,78 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Webpage</title>
+    <title>Advanced CSS UI</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>My Webpage</h1>
+
+    <header class="navbar">
+        <h2 class="logo">CSS Studio</h2>
+
         <nav>
             <a href="#home">Home</a>
+            <a href="#features">Features</a>
             <a href="#about">About</a>
-            <a href="#services">Services</a>
-            <a href="#contact">Contact</a>
         </nav>
+
+        <button id="themeToggle">Dark Mode</button>
     </header>
-    <main id="home">
-        <section id="about">
-            <h2>About Us</h2>
-            <p>Welcome to my webpage. Learning HTML, CSS and Programming.</p>
-        </section>
-        <section id="services">
-            <h2>Our Services</h2>
-            <div class="grid">
-                <article class="card">Web Design</article>
-                <article class="card">Web Development</article>
-                <article class="card">Programming</article>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="tagline">ADVANCED CSS</p>
+                <h1>Explore Advanced CSS</h1>
+                <p>
+                    Build beautiful interfaces using modern CSS
+                    properties, animations and effects.
+                </p>
+                <a href="#features" class="hero-button">Explore Features</a>
             </div>
         </section>
-        <section id="contact">
-            <h2>Contact Us</h2>
-            <p>Email: example@gmail.com</p>
+
+        <section id="features" class="features">
+            <h2>Our CSS Features</h2>
+
+            <div class="card-container">
+
+                <div class="card">
+                    <h3>Theme Switcher</h3>
+                    <p>Switch between dark and light themes.</p>
+                    <span class="feature-icon">☀️</span>
+                </div>
+
+                <div class="card">
+                    <h3>Loading Spinner</h3>
+                    <p>CSS-only animated loading effect.</p>
+                    <div class="spinner"></div>
+                </div>
+
+                <div class="card">
+                    <h3>Progress Bar</h3>
+                    <p>Animated progress indicator using CSS.</p>
+                    <div class="progress-track">
+                        <div class="progress-fill"></div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <h2>About This Project</h2>
+            <p>
+                This project demonstrates CSS custom properties,
+                animations, pseudo-elements, smooth scrolling
+                and sticky navigation.
+            </p>
         </section>
     </main>
+
     <footer>
-        <p>Copyright &copy; 2026 My Webpage</p>
+        <p>Created with HTML, CSS and JavaScript</p>
     </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
