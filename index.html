@@ -17,6 +17,7 @@
                 <li><a href="#home">Home</a></li>
                 <li><a href="#features">Features</a></li>
                 <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#posts">Posts</a></li>
                 <li><a href="#footer">Contact</a></li>
             </ul>
         </nav>
@@ -69,12 +70,33 @@
         </div>
     </section>
 
+    <!-- API Posts Section -->
+    <section class="features" id="posts">
+        <h2>Latest Posts</h2>
+        <p>Explore posts fetched from JSONPlaceholder API.</p>
+
+        <div style="margin: 20px;">
+            <button id="promise-btn" class="btn">
+                Load with Promise
+            </button>
+
+            <button id="async-btn" class="btn">
+                Load with Async/Await
+            </button>
+        </div>
+
+        <p id="post-status">Click a button to load posts.</p>
+
+        <div class="feature-grid" id="post-list"></div>
+    </section>
+
+
     <!-- Footer -->
     <footer id="footer">
         <h3>NOVA</h3>
         <p>Making digital experiences better.</p>
         <p>&copy; 2026 NOVA. All rights reserved.</p>
     </footer>
-
+    <script src="script.js"></script>
 </body>
 </html>
