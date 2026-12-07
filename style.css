@@ -112,3 +112,11 @@ footer {
         font-size: 3.5rem;
     }
 }
+#post-status {
+    margin: 1rem;
+    color: #2563eb;
+}
+
+#post-list {
+    margin-top: 1.5rem;
+}
