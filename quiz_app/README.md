@@ -53,7 +53,7 @@ quiz_app/
 
 ## Live Demo
 
-[View Live Quiz App](ADD_YOUR_GITHUB_PAGES_LINK_HERE)
+[View Live Quiz App](https://sandya-733.github.io/cynaris-internship-sandya/quiz_app/)
 
 ## How to Run
 
