@@ -40,15 +40,15 @@ quiz_app/
 ## Screenshots
 
 ### Desktop View
-![Desktop View](<img width="1916" height="907" alt="image" src="https://github.com/user-attachments/assets/b496162f-b563-4738-aad4-c48a330dd72b" />
+![Desktop View](<img width="1916" height="907" alt="Screenshot 2026-12-09 233624" src="https://github.com/user-attachments/assets/ccffc595-9f31-44f9-96c4-99d402778edb" />
 )
 
 ### Tablet View
-![Tablet View](<img width="1910" height="912" alt="image" src="https://github.com/user-attachments/assets/7ea2d078-951b-4b60-b4bf-67b580156ba1" />
+![Tablet View](<img width="1910" height="912" alt="Screenshot 2026-12-09 233740" src="https://github.com/user-attachments/assets/d7c58959-fc59-4cf6-8c8a-087d43a6cfe8" />
 )
 
 ### Mobile View
-![Mobile View](<img width="1917" height="920" alt="image" src="https://github.com/user-attachments/assets/c19cb7fb-8434-4c87-b378-bb4084126e29" />
+![Mobile View](<img width="1917" height="922" alt="Screenshot 2026-12-09 235944" src="https://github.com/user-attachments/assets/4cb02b8e-2a81-4759-8138-d720ff3983f6" />
 )
 
 ## Live Demo
