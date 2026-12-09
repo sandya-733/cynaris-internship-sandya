@@ -40,13 +40,16 @@ quiz_app/
 ## Screenshots
 
 ### Desktop View
-![Desktop View](screenshots/desktop.png)
+![Desktop View](<img width="1916" height="907" alt="image" src="https://github.com/user-attachments/assets/b496162f-b563-4738-aad4-c48a330dd72b" />
+)
 
 ### Tablet View
-![Tablet View](screenshots/tablet.png)
+![Tablet View](<img width="1910" height="912" alt="image" src="https://github.com/user-attachments/assets/7ea2d078-951b-4b60-b4bf-67b580156ba1" />
+)
 
 ### Mobile View
-![Mobile View](screenshots/mobile.png)
+![Mobile View](<img width="1917" height="920" alt="image" src="https://github.com/user-attachments/assets/c19cb7fb-8434-4c87-b378-bb4084126e29" />
+)
 
 ## Live Demo
 
