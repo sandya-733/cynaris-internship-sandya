@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gatherly Event Manager</title><link rel="stylesheet" href="style.css"></head><body>
+<header><h1>Gatherly</h1><div id="who"></div></header>
+<main>
+<aside>
+  <form id="auth">
+    <h2>Log in or register</h2>
+    <label>Name (to register)<input name="name"></label>
+    <label>Email<input name="email" type="email" required></label>
+    <label>Password<input name="password" type="password" minlength="6" required></label>
+    <button value="login">Log in</button> <button value="register" class="quiet">Register</button>
+  </form>
+  <form id="event" hidden>
+    <h2 id="formTitle">New event</h2>
+    <label>Title<input name="title" required></label>
+    <label>Date<input name="date" type="date" required></label>
+    <label>Venue<input name="venue" required></label>
+    <label>Capacity<input name="capacity" type="number" min="1" value="50" required></label>
+    <label>Description<textarea name="description" rows="3"></textarea></label>
+    <button>Save event</button> <button type="reset" class="quiet">Clear</button>
+  </form>
+</aside>
+<section><input id="search" type="search" placeholder="Search by title or venue" aria-label="Search events">
+<p id="msg" role="status"></p><div id="list"></div></section>
+</main>
+<script src="config.js"></script><script src="app.js"></script></body></html>

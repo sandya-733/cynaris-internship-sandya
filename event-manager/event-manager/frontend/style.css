@@ -1,0 +1,14 @@
+:root{--ink:#1d2340;--paper:#eef1f8;--card:#fff;--brand:#3a3fbf;--stub:#ffd45c}
+*{box-sizing:border-box} [hidden]{display:none!important}
+body{margin:0;font-family:"Trebuchet MS",system-ui,sans-serif;background:var(--paper);color:var(--ink)}
+header{display:flex;justify-content:space-between;align-items:center;padding:1rem 5vw;background:var(--brand);color:#fff}
+h1{margin:0} main{display:grid;grid-template-columns:300px 1fr;gap:2rem;padding:2rem 5vw;align-items:start}
+form{background:var(--card);padding:1.25rem;border-radius:8px} h2{margin-top:0;font-size:1.15rem}
+label{display:block;margin-bottom:.7rem} input,textarea{width:100%;padding:.55rem;border:1px solid #9aa1bd;border-radius:4px;font:inherit}
+button{padding:.5rem .9rem;margin:0 .4rem .3rem 0;border:1px solid var(--brand);border-radius:4px;background:var(--brand);color:#fff;cursor:pointer}
+button.quiet{background:#fff;color:var(--brand)} :focus-visible{outline:3px solid #e08a00}
+#msg{color:#a3142c;min-height:1.2em}
+.ticket{display:flex;background:var(--card);margin-bottom:1rem;border-radius:12px;overflow:hidden}
+.stub{width:110px;flex:none;background:var(--stub);border-right:3px dashed var(--paper);display:flex;flex-direction:column;align-items:center;justify-content:center}
+.stub strong{font-size:2.6rem} .info{padding:1rem;min-width:0;overflow-wrap:anywhere} h3{margin:0} p{margin:.4rem 0}
+@media(max-width:720px){main{grid-template-columns:1fr}.stub{width:80px}}
